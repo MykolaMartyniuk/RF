@@ -1,6 +1,6 @@
 # 3 GHz two-patch array on FR-4
 
-Two copies of the [3 GHz patch](../patch-3GHz) fed in phase from one 50 Ω port. Designed and simulated in CST; not fabricated yet.
+Two copies of the [3 GHz patch](../patch-3GHz) fed in phase from one 50 Ω port. Designed and simulated in CST; boards ordered, not measured yet.
 
 ![model](img/geometry.png)
 
@@ -61,4 +61,4 @@ Directivity is 2.15 dB above the single patch and 0.38 dB below the d = 60 mm ve
 **Open question:** why is the array's efficiency higher than the single patch's? Untested guess: the neighbouring patch increases each element's radiation resistance, so energy leaves into space faster and has less time to burn in the FR-4.
 
 ## Next
-Same as the single patch: board-house ε_r, re-tune, layout, fabricate, measure. Board exceeds 100 × 100 mm — check JLCPCB price tier.
+Before ordering I re-tuned the patches to L = 22.75 mm for ε_r = 4.6, same as the single patch. Next: solder the SMA connector and measure.

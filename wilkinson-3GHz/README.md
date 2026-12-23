@@ -1,6 +1,6 @@
 # 3 GHz Wilkinson divider on FR-4
 
-Equal split, in-phase 1 → 2 divider for 3 GHz; intended as a feed network for antenna arrays. Designed and simulated in CST; not fabricated yet.
+Equal split, in-phase 1 → 2 divider for 3 GHz; intended as a feed network for antenna arrays. Designed and simulated in CST; boards ordered, not measured yet.
 
 ![geometry](img/geometry.png)
 
@@ -68,4 +68,4 @@ The field plots show it clearly: driven from port 1 the power splits evenly; dri
 | ![](img/field-port1.png) | ![](img/field-port2.png) |
 
 ## Next
-Layout with SMA connectors and a 0603 100 Ω resistor → fabricate together with the antennas → measure.
+The board is ordered together with the antennas. Next: solder the SMA connectors and the 0603 100 Ω resistor → measure.

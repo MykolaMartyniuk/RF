@@ -1,6 +1,6 @@
 # 3 GHz inset-fed patch on FR-4
 
-Single rectangular patch for 3.0 GHz on 1.6 mm FR-4, fed by a 50 Ω microstrip line through an inset. Designed and simulated in CST; not fabricated yet.
+Single rectangular patch for 3.0 GHz on 1.6 mm FR-4, fed by a 50 Ω microstrip line through an inset. Designed and simulated in CST; boards ordered, not measured yet.
 
 ![model](img/geometry.png)
 
@@ -57,4 +57,5 @@ Sweeping ε_r from 4.2 to 4.7 moves the resonance from ≈ 3.065 to ≈ 2.905 GH
 
 ## Status / next
 Works in simulation: resonance at 3.0 GHz, good match, wide broadside beam, as the two-slot model predicts. Limits are the narrow band and low efficiency of FR-4.
-Next: board-house ε_r → re-tune L → layout with an SMA edge connector → fabricate → measure S11 on a VNA (expect a weak dip near 2.4 GHz from the parasitic mode along W).
+Before ordering I took ε_r = 4.6 for the JLCPCB laminate and re-tuned L to 22.75 mm. I also ordered a second version with L = 23 mm in case the real ε_r is lower.
+Next: solder the SMA edge connectors → measure S11 on a VNA (expect a weak dip near 2.4 GHz from the parasitic mode along W).
